@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6v0284/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0284/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 郭顯邕等造一切經記
+  identifiers:
+    krp: KR6v0284
+    cbeta: I01n0080
+    cbeta_old_id: I01n0080
+    authorityid: CA0008215
+    json_key: I0080
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0080.xml
+    old_id: I01n0080
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0284_000-I.yaml, hash: 'sha256:ec8a113f3036a258103c8f492b7c03420c155160e85ab9990de7b1b7e8f1cba7'}
+  - {seq: 1, filename: KR6v0284_001-I.yaml, hash: 'sha256:6d052b24eeb296827e320308247b805ee0a7c1b7d8081cee5dd186c2fc104abc'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0284_000-I.markers.yaml, hash: 'sha256:ccb741cd7166a4bdbdecf4ae4829c4e96ac326f1298904b2ea9364f333b12655'}
+  - {seq: 1, role: markers, filename: assets/KR6v0284_001-I.markers.yaml, hash: 'sha256:58b70b22b1fb34a1c4a1335c2c1d0d086871c05be4c8b18173d01397f451a001'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0284_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 727
+  label: 郭顯邕等造一切經記
+  type: juan
+  level: 1
+hash: sha256:9a74d20aee0e319fe5b7caeced953dd03ea8cd396c3daf32f2f4e42807b53ab9

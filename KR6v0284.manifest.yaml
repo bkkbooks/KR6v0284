@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6v0284/v1
+canonical_location: https://kanripo.org/bkk/KR6v0284/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 郭顯邕等造一切經記
+  identifiers:
+    alt_id:
+    - I01n0080
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0080.xml
+    old_id: I01n0080
+  edition:
+    short: bkk
+editions:
+- short: 佛拓
+  label: 佛拓
+  source_xml_id: wit.orig
+- short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0284_000.yaml, hash: 'sha256:ec8a113f3036a258103c8f492b7c03420c155160e85ab9990de7b1b7e8f1cba7'}
+  - {seq: 1, filename: KR6v0284_001.yaml, hash: 'sha256:11d40913290b93d252edd2b316899f83f028fa7a3762aeb69dedb6431e2fbd1c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0284_001.markers.yaml, hash: 'sha256:ba50a0b6992b364301a5ab4329b982c7c3ddc9e5afc54f277b20c44f78daa375'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0284_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 727
+  label: 郭顯邕等造一切經記
+  type: juan
+  level: 1
+hash: sha256:bcd7cd9708f67e415f2ccf29e69c440cbd8e9271aadef33c136141330c4dfc41
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0284/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 郭顯邕等造一切經記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0080.xml
+    old_id: I01n0080
+hash: sha256:ec8a113f3036a258103c8f492b7c03420c155160e85ab9990de7b1b7e8f1cba7
