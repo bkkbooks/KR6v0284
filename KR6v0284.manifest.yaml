@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0284_000.yaml, hash: 'sha256:ec8a113f3036a258103c8f492b7c03420c155160e85ab9990de7b1b7e8f1cba7'}
-  - {seq: 1, filename: KR6v0284_001.yaml, hash: 'sha256:11d40913290b93d252edd2b316899f83f028fa7a3762aeb69dedb6431e2fbd1c'}
+  - {seq: 1, filename: KR6v0284_001.yaml, hash: 'sha256:6d052b24eeb296827e320308247b805ee0a7c1b7d8081cee5dd186c2fc104abc'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0284_001.markers.yaml, hash: 'sha256:ba50a0b6992b364301a5ab4329b982c7c3ddc9e5afc54f277b20c44f78daa375'}
+  - {seq: 0, role: markers, filename: assets/KR6v0284_000.markers.yaml, hash: 'sha256:d515f0dcdabc3ea4cd712e1e0e1beed0f0c7940024bb96aba0be62a4f0801a9b'}
+  - {seq: 1, role: markers, filename: assets/KR6v0284_001.markers.yaml, hash: 'sha256:591456b0d763fa759a30eefcf6bdcbe25d46b0bb78c501aff5f511d9278756d4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 郭顯邕等造一切經記
   type: juan
   level: 1
-hash: sha256:bcd7cd9708f67e415f2ccf29e69c440cbd8e9271aadef33c136141330c4dfc41
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:639047cc9a14075e2927c8e424b176a3e24c307f8247539b3480cbf8b0621c17
