@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0284/v1
 canonical_location: https://kanripo.org/bkk/KR6v0284/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 郭顯邕等造一切經記
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0284_000.yaml, hash: 'sha256:ec8a113f3036a258103c8f492b7c03420c155160e85ab9990de7b1b7e8f1cba7'}
-  - {seq: 1, filename: KR6v0284_001.yaml, hash: 'sha256:6d052b24eeb296827e320308247b805ee0a7c1b7d8081cee5dd186c2fc104abc'}
+  - {seq: 1, filename: KR6v0284_001.yaml, hash: 'sha256:fb71e572d29b7156ad31a075a7e7b303a4e4d68a7d8273fe77ea96027c6a0d51'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0284_000.markers.yaml, hash: 'sha256:d515f0dcdabc3ea4cd712e1e0e1beed0f0c7940024bb96aba0be62a4f0801a9b'}
-  - {seq: 1, role: markers, filename: assets/KR6v0284_001.markers.yaml, hash: 'sha256:591456b0d763fa759a30eefcf6bdcbe25d46b0bb78c501aff5f511d9278756d4'}
+  - {seq: 1, role: markers, filename: assets/KR6v0284_001.markers.yaml, hash: 'sha256:d4007a3988287a66169814b9d9fcc2f69f65087cce89fb87e7b766ec98061a46'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 郭顯邕等造一切經記
   type: juan
   level: 1
-hash: sha256:639047cc9a14075e2927c8e424b176a3e24c307f8247539b3480cbf8b0621c17
+hash: sha256:b83554c9a01751c1aba14c850978f752655cacfb7b4eca1269304391756736c5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
